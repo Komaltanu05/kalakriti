@@ -1,0 +1,95 @@
+.cartContainer{
+  width:90%;
+  margin:20px auto;
+  background:white;
+  padding:20px;
+  border-radius:15px;
+}
+
+.cartContainer h1{
+  margin-bottom:20px;
+}
+
+.cartCard{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border:1px solid #eee;
+  border-radius:12px;
+  padding:15px;
+  margin-bottom:15px;
+}
+
+.cartCard img{
+  width:90px;
+  height:90px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.details{
+  width:220px;
+}
+
+.details p{
+  margin-top:5px;
+  color:gray;
+}
+
+.quantity{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.quantity button1{
+  width:32px;
+  height:32px;
+  border:none;
+  background:#f9a826;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+.quantity button2{
+  width:32px;
+  height:32px;
+  border:none;
+  background:#26f981;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.deleteBtn{
+  border:none;
+  background:none;
+  cursor:pointer;
+  font-size:18px;
+}
+
+.bottom{
+  margin-top:20px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.orderBtn{
+  border:none;
+  background:#0d6efd;
+  color:white;
+  padding:12px 25px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.heading{
+  display:flex;
+  justify-content:space-evenly;
+}
+#Talign{
+  margin-right:40px;
+}
+#Qalign{
+  margin-left:40px;
+}
